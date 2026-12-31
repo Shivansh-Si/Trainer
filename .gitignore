@@ -1,0 +1,18 @@
+# Build output
+BCTrainer.exe
+*.pdb
+*.obj
+bin/
+obj/
+
+# Per-machine settings and diagnostics
+trainer.ini
+trainer.log
+
+# Editor / OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
